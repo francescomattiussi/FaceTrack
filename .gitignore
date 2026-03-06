@@ -1,0 +1,12 @@
+# Cartelle di ambiente e build
+venv/
+__pycache__/
+.idea/
+.vscode/
+
+# Dati di registrazione
+recordings/
+
+# Altri file temporanei
+*.pyc
+*.pyo
